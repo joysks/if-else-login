@@ -1,0 +1,25 @@
+import React from 'react';
+
+const loginStatusBtn=(status)=>{
+ if (status){
+  return <button>login Btn</button>
+ }
+ else{
+return<button>Logout Btn</button>
+
+ }
+
+}
+
+const App = () => {
+  return (
+    <div>
+
+      <h1> login Status</h1>
+      {loginStatusBtn(false)}
+      
+    </div>
+  );
+};
+
+export default App;
